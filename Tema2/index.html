@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Info Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <strong>Campus Hub</strong>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="pages/library.html">Bibliotecă</a></li>
+            <li><a href="pages/cantina.html">Cantină</a></li>
+            <li><a href="pages/events.html">Evenimente</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1 class="hero-title">Explorează Campusul</h1>
+        <p>Toate resursele universitare într-un singur loc.</p>
+    </header>
+
+    <div class="filters">
+        <button class="active" onclick="filterData('all', event)">Toate</button>
+        <button onclick="filterData('studiu', event)">📚 Studiu</button>
+        <button onclick="filterData('evenimente', event)">🎉 Evenimente</button>
+    </div>
+
+    <main id="resource-container">
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

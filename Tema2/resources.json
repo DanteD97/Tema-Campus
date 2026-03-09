@@ -1,0 +1,36 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "name": "Biblioteca Centrală",
+      "type": "studiu",
+      "location": "Corp A, Etaj 2",
+      "program": "08:00 - 20:00",
+      "tags": ["cărți", "wifi", "liniște"]
+    },
+    {
+      "id": 2,
+      "name": "Cantina Studențească",
+      "type": "food",
+      "location": "Corp D, Parter",
+      "program": "11:30 - 18:00",
+      "tags": ["prânz", "meniul-zilei", "card-student"]
+    },
+    {
+      "id": 3,
+      "name": "Workshop: Web Dev",
+      "type": "evenimente",
+      "location": "Sala IT, Corp B",
+      "program": "15 Martie, 14:00",
+      "tags": ["curs", "coding"]
+    },
+    {
+      "id": 4,
+      "name": "Sala de Lectură 24/7",
+      "type": "studiu",
+      "location": "Corp C, Parter",
+      "program": "Non-stop",
+      "tags": ["noapte", "cafea"]
+    }
+  ]
+}
